@@ -2,110 +2,72 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmed Mohamed</title>
-  <link rel="shortcut icon" href="Ahmed.png" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Mohamed – تطبيقات أندرويد وويندوز</title>
+  <meta name="description" content="تطبيقات صحتنا بذكاء والزراعة الذكية للأندرويد والكمبيوتر.">
+  <meta name="theme-color" content="#f4f6fa">
+  <link rel="icon" href="Ahmed.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-      <!-- قسم الواجهة الترحيبية -->
-      <div id="img">
-         <img src="Ahmed.png" alt="Ahmed Mohamed" class="profile-img">
-         <h1 id="h1">Ahmed Mohamed</h1>
-      </div>
 
-    <!-- متجر التطبيقات -->
-    <header>
-        <h1>متجر التطبيقات والألعاب</h1>
-        <p>اضغط على تحميل لتجربة الحركة الذكية</p>
-    </header>
-
-    <div class="apps-container">
-
-        <!-- التطبيق الأول -->
-        <div class="app-card">
-            <img src="صحتنا بذكاء.png" alt="أيقونة تطبيق صحتنا بذكاء" class="app-icon">
-            <h3 class="app-title" title="تطبيق صحتنا بذكاء">تطبيق صحتنا بذكاء</h3>
-            <p class="app-desc">تطبيق متطور لإجراء النظام الصحي وتنظيم الوجبات والمتابعة الطبية اليومية.</p>
-            
-            <!-- نسخة الأندرويد -->
-            <p class="platform-label">نسخة الأندرويد:</p>
-            <div class="container">
-              <label class="label">
-                <input type="checkbox" class="input" onchange="startDownload(this, 'صحتنا بذكاء.apk')" />
-                <span class="circle">
-                  <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
-                  </svg>
-                  <div class="square"></div>
-                </span>
-                <p class="title">تحميل APK</p>
-                <p class="title" style="color: rgb(35, 174, 35);">تم التحميل ✓</p>
-              </label>
-            </div>
-
-            <!-- نسخة الكمبيوتر -->
-            <p class="platform-label windows-label">نسخة الكمبيوتر (Windows):</p>
-            <div class="container">
-              <label class="label windows-btn">
-                <input type="checkbox" class="input" onchange="startDownload(this, 'Smart.Health.zip')" />
-                <span class="circle">
-                  <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
-                  </svg>
-                  <div class="square"></div>
-                </span>
-                <p class="title">تحميل EXE</p>
-                <p class="title" style="color: rgb(35, 174, 35);">تم التحميل ✓</p>
-              </label>
-            </div>
-        </div>
-
-        <!-- التطبيق الثاني -->
-        <div class="app-card">
-            <img src="الزراعة الذكية.png" alt="أيقونة تطبيق الزراعة الذكية" class="app-icon">
-            <h3 class="app-title" title="تطبيق الزراعة الذكية">تطبيق الزراعة الذكية</h3>
-            <p class="app-desc">مراقبة وإدارة محاصيلك الزراعية، وتحليل التربة ونظام الري بذكاء اصطناعي.</p>
-            
-            <!-- نسخة الأندرويد -->
-            <p class="platform-label">نسخة الأندرويد:</p>
-            <div class="container">
-              <label class="label">
-                <input type="checkbox" class="input" onchange="startDownload(this, 'الزراعة الذكية.apk')" />
-                <span class="circle">
-                  <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
-                  </svg>
-                  <div class="square"></div>
-                </span>
-                <p class="title">تحميل APK</p>
-                <p class="title" style="color: rgb(35, 174, 35);">تم التحميل ✓</p>
-              </label>
-            </div>
-
-            <!-- نسخة الكمبيوتر -->
-            <p class="platform-label windows-label">نسخة الكمبيوتر (Windows):</p>
-            <div class="container">
-              <label class="label windows-btn">
-                <input type="checkbox" class="input" onchange="startDownload(this, 'Smart.Farming.zip')" />
-                <span class="circle">
-                  <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
-                  </svg>
-                  <div class="square"></div>
-                </span>
-                <p class="title">تحميل EXE</p>
-                <p class="title" style="color: rgb(35, 174, 35);">تم التحميل ✓</p>
-              </label>
-            </div>
-        </div>
-
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Ahmed Mohamed</h1>
+      <p>أطوّر تطبيقات للأندرويد والكمبيوتر، تساعدك على تنظيم صحتك وإدارة مزرعتك بسهولة.</p>
+      <a class="btn-primary" href="#apps">تصفّح التطبيقات</a>
     </div>
+    <div class="hero-img">
+      <img src="Ahmed.png" alt="Ahmed Mohamed">
+    </div>
+  </header>
 
-    <!-- زر واتساب عائم وثابت -->
-    <a href="https://wa.me/201208144800?text=مرحباً، أحتاج إلى مساعدة بخصوص متجر التطبيقات" target="_blank" class="floating-whatsapp" title="تواصل معنا عبر واتساب">
-        💬 تواصل معنا
+  <main id="apps">
+    <h2 class="section-title">التطبيقات</h2>
+
+    <article class="app" style="--accent:#f59e0b">
+      <img class="app-icon" src="صحتنا بذكاء.png" alt="">
+      <div class="app-body">
+        <h3>صحتنا بذكاء</h3>
+        <p>نظام صحي متكامل لتنظيم الوجبات ومتابعة حالتك الطبية يوميًا.</p>
+      </div>
+      <div class="app-actions">
+        <button class="dl" data-file="صحتنا بذكاء.apk">
+          <span class="dl-main">تحميل لأندرويد</span><span class="dl-sub">ملف APK</span>
+        </button>
+        <button class="dl alt" data-file="Smart.Health.zip">
+          <span class="dl-main">تحميل لويندوز</span><span class="dl-sub">ملف مضغوط ZIP</span>
+        </button>
+      </div>
+    </article>
+
+    <article class="app" style="--accent:#22c55e">
+      <img class="app-icon" src="الزراعة الذكية.png" alt="">
+      <div class="app-body">
+        <h3>الزراعة الذكية</h3>
+        <p>مراقبة المحاصيل وتحليل التربة وإدارة الري بدعم الذكاء الاصطناعي.</p>
+      </div>
+      <div class="app-actions">
+        <button class="dl" data-file="الزراعة الذكية.apk">
+          <span class="dl-main">تحميل لأندرويد</span><span class="dl-sub">ملف APK</span>
+        </button>
+        <button class="dl alt" data-file="Smart.Farming.zip">
+          <span class="dl-main">تحميل لويندوز</span><span class="dl-sub">ملف مضغوط ZIP</span>
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <a class="wa" href="https://wa.me/201208144800?text=مرحباً، أحتاج إلى مساعدة بخصوص التطبيقات" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1 2.700c.1.200 1.800 2.800 4.500 3.900 1.700.7 2.300.8 3.200.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3Z"/></svg>
+      تواصل عبر واتساب
     </a>
-    <script src="main.js"></script>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
